@@ -1,0 +1,12 @@
+Khushboo Gurbani
+Computer Science Student | Web Developer | Tech Enthusiast
+
+Email: gurbanikhushboo18@gmail.com
+GitHub: https://github.com/khushboogurbani
+LinkedIn: https://www.linkedin.com/in/khushboo-gurbani-8b97bb2a9
+
+Summary:
+Passionate Computer Science student with a strong interest in web development, programming, and technology. I enjoy building modern, user-friendly applications and continuously learning new technologies.
+
+Skills:
+HTML5, CSS3, JavaScript, Python, C/C++, SQL, Git, GitHub, Responsive Web Design

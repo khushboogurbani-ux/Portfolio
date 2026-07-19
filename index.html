@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Khushboo Gurbani is a Computer Science student and aspiring full-stack developer building modern, polished web experiences."
+    />
+    <meta name="theme-color" content="#07111f" />
+    <title>Khushboo Gurbani | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loader"></div>
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary navigation">
+        <a class="brand" href="#home">Khushboo.</a>
+        <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+            <span class="theme-icon">☀</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="hero section container">
+        <div class="hero-copy reveal">
+          <div class="pill">Software Engineering • Web Development • Product Thinking</div>
+          <p class="eyebrow">Computer Science Student • Web Developer • Tech Enthusiast</p>
+          <h1>Hello, I’m <span>Khushboo Gurbani</span></h1>
+          <p class="hero-text">
+            I build thoughtful digital products with clean architecture, polished interfaces, and a strong passion for modern web experiences.
+            I love working with <span id="typing-text"></span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            <a class="btn btn-ghost" href="resume.txt" download>Download Resume</a>
+          </div>
+          <div class="hero-badges">
+            <span>Responsive Design</span>
+            <span>Full-Stack Curious</span>
+            <span>Clean UI</span>
+            <span>Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-wrap">
+            <img src="images/photo1.jpeg" alt="Khushboo Gurbani portrait" class="hero-photo" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Crafting thoughtful tech experiences with curiosity and discipline.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="about-card reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              I am a passionate Computer Science student with a strong interest in Web Development, Programming, and Technology. I enjoy building modern, user-friendly applications and continuously learning new technologies. My goal is to become a skilled Full Stack Developer and contribute to impactful digital solutions.
+            </p>
+          </article>
+          <article class="about-card reveal">
+            <h3>Education & Learning</h3>
+            <ul class="timeline">
+              <li>
+                <span>2023 – 2026</span>
+                <strong>Bachelor of Computer Applications (BCA)</strong>
+                <p>
+                  Built a strong foundation in programming, web development, database management, and software engineering through academic learning, practical projects, and continuous skill development.
+                </p>
+              </li>
+              <li>
+                <span>Online Tutor | Web Development Enthusiast</span>
+                <strong>Mentoring & Growth</strong>
+                <p>
+                  Actively providing online tutoring and mentoring students while pursuing my passion for technology. This experience has enhanced my communication, leadership, and analytical thinking skills, alongside developing expertise in web development, programming, and modern software technologies.
+                </p>
+              </li>
+            </ul>
+          </article>
+          <article class="about-card reveal about-photo-card">
+            <img src="images/photo2.jpeg" alt="Khushboo Gurbani in a professional setting" />
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Core capabilities shaped by practical development and continuous learning.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>HTML5</h3>
+              <span>95%</span>
+            </div>
+            <div class="progress-bar"><span data-width="95"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>CSS3</h3>
+              <span>92%</span>
+            </div>
+            <div class="progress-bar"><span data-width="92"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>JavaScript</h3>
+              <span>90%</span>
+            </div>
+            <div class="progress-bar"><span data-width="90"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>Python</h3>
+              <span>88%</span>
+            </div>
+            <div class="progress-bar"><span data-width="88"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>C/C++</h3>
+              <span>84%</span>
+            </div>
+            <div class="progress-bar"><span data-width="84"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>SQL</h3>
+              <span>86%</span>
+            </div>
+            <div class="progress-bar"><span data-width="86"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>Git</h3>
+              <span>90%</span>
+            </div>
+            <div class="progress-bar"><span data-width="90"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>GitHub</h3>
+              <span>92%</span>
+            </div>
+            <div class="progress-bar"><span data-width="92"></span></div>
+          </article>
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <h3>Responsive Web Design</h3>
+              <span>94%</span>
+            </div>
+            <div class="progress-bar"><span data-width="94"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work blending usability, clean code, and strong product thinking.</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual visual-one"></div>
+            <div class="project-content">
+              <h3>Personal Portfolio Website</h3>
+              <p>A premium, responsive portfolio experience designed with modern UI principles and smooth interactions.</p>
+              <div class="tech-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a class="project-link" href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual visual-two"></div>
+            <div class="project-content">
+              <h3>Student Management System</h3>
+              <p>A structured application for managing student records, courses, and data efficiently.</p>
+              <div class="tech-list">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>CRUD</span>
+              </div>
+              <a class="project-link" href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual visual-three"></div>
+            <div class="project-content">
+              <h3>Weather App</h3>
+              <p>A clean, real-time weather interface with responsive design and user-friendly interactions.</p>
+              <div class="tech-list">
+                <span>JavaScript</span>
+                <span>API</span>
+                <span>CSS</span>
+              </div>
+              <a class="project-link" href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-visual visual-four"></div>
+            <div class="project-content">
+              <h3>To-Do List Application</h3>
+              <p>An organized task planner with a focused experience for daily productivity and tracking.</p>
+              <div class="tech-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+              <a class="project-link" href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="achievements" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Achievements & Certifications</p>
+          <h2>Milestones that reflect growth, persistence, and technical ambition.</h2>
+        </div>
+        <div class="achievement-layout">
+          <div class="achievement-card reveal">
+            <h3>Certifications</h3>
+            <ul>
+              <li>Responsive Web Design Fundamentals</li>
+              <li>Python for Development and Problem Solving</li>
+              <li>Version Control with Git and GitHub</li>
+            </ul>
+          </div>
+          <div class="achievement-card reveal">
+            <h3>Highlights</h3>
+            <ul>
+              <li>Built responsive and polished web interfaces</li>
+              <li>Developed multiple small-scale applications</li>
+              <li>Committed to continuous learning and improvement</li>
+            </ul>
+          </div>
+          <div class="gallery-card reveal">
+            <img src="images/photo3.jpeg" alt="Portfolio achievements gallery" />
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something polished, useful, and memorable.</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>Connect</h3>
+            <ul class="contact-links">
+              <li><a href="mailto:gurbanikhushboo18@gmail.com">gurbanikhushboo18@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/khushboo-gurbani-8b97bb2a9" target="_blank" rel="noreferrer">LinkedIn</a></li>
+              <li><a href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer">GitHub</a></li>
+            </ul>
+            <div class="social-row">
+              <a href="https://www.linkedin.com/in/khushboo-gurbani-8b97bb2a9" target="_blank" rel="noreferrer" aria-label="LinkedIn">in</a>
+              <a href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+              <a href="mailto:gurbanikhushboo18@gmail.com" aria-label="Email">✉</a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Your email" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="5" placeholder="Tell me about your idea" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>© <span id="year"></span> Khushboo Gurbani. Crafted with purpose.</p>
+        <div class="footer-links">
+          <a href="https://github.com/khushboogurbani" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/khushboo-gurbani-8b97bb2a9" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
